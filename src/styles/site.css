@@ -47,6 +47,7 @@ h1 {
 }
 
 h2 {
+  clear: both;
   margin: 3.25rem 0 1rem;
   font: 600 0.8rem/1.4 var(--sans);
   letter-spacing: 0.12em;
@@ -102,6 +103,15 @@ li > p + p {
   line-height: 1.55;
 }
 
+/* Photo beside the intro */
+.portrait {
+  float: right;
+  width: 120px;
+  height: 120px;
+  margin: 0.3rem 0 1rem 1.5rem;
+  border-radius: 50%;
+}
+
 /* Flies */
 .flies {
   position: absolute;
@@ -143,6 +153,12 @@ li > p + p {
 }
 
 @media (max-width: 30rem) {
+  .portrait {
+    width: 84px;
+    height: 84px;
+    margin-left: 1rem;
+  }
+
   html {
     font-size: 1.0625rem;
   }
