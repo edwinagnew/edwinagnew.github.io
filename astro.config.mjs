@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://edwinagnew.github.io",
+  site: "https://edwinagnew.com",
   devToolbar: { enabled: false },
 });
