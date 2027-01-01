@@ -1,0 +1,49 @@
+---
+// The words on the page live in content/home.md. This file just lays them out.
+import { Content, frontmatter } from "../../content/home.md";
+import "../styles/site.css";
+
+// Flies in the page margins (wide screens only). Edit freely:
+// side = which margin, top = distance from the top of the page,
+// x = where in the margin (0 = page edge, 1 = against the text),
+// size = width in pixels, turn = angle in degrees.
+// The drawings face left; flies in the left margin are flipped to face the text.
+const marginFlies = [
+  { src: "/flies/fly-1.svg", side: "left", top: 140, x: 0.55, size: 112, turn: 12 },
+  { src: "/flies/fly-4.svg", side: "right", top: 560, x: 0.4, size: 104, turn: 20 },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{frontmatter.title}</title>
+    <meta name="description" content={frontmatter.description} />
+    <link rel="icon" href="/flies/fly-1.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="flies" aria-hidden="true">
+      {marginFlies.map((f) => (
+        <img
+          class="fly"
+          src={f.src}
+          alt=""
+          width={f.size}
+          style={`top:${f.top}px;${f.side}:calc((50% - var(--column) / 2 - ${f.size}px) * ${f.x});--turn:${f.turn}deg;--flip:${f.side === "left" ? -1 : 1}`}
+        />
+      ))}
+    </div>
+
+    <main>
+      <header>
+        <h1>{frontmatter.name}</h1>
+        <img class="fly fly-small" src="/flies/fly-2.svg" alt="" aria-hidden="true" width="54" style="--turn:14deg" />
+      </header>
+
+      <Content />
+
+    </main>
+  </body>
+</html>

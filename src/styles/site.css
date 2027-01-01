@@ -1,0 +1,157 @@
+:root {
+  --column: 34rem;
+  --ink: #232220;
+  --muted: #6b675f;
+  --paper: #fbfaf6;
+  --link: #2d5a4a;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.1875rem/1.6 var(--serif);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  position: relative;
+  overflow-x: hidden;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: 5.5rem 1.5rem 4rem;
+}
+
+header {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  font-weight: normal;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 3.25rem 0 1rem;
+  font: 600 0.8rem/1.4 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Lists of papers and projects: title on its own line, details below. */
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+  font-size: 0.95em;
+}
+
+li > a:first-child,
+li > p:first-child > a:first-child {
+  display: block;
+  font-size: 1.0526em;
+  color: var(--link);
+}
+
+/* A blank line inside any item (to add a description) makes Markdown wrap
+   every item of that list in <p>. Zero those margins so the list looks
+   the same either way. */
+li > p {
+  margin: 0;
+}
+
+/* The optional description: the second paragraph of an item. */
+li > p + p {
+  margin-top: 0.35rem;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+/* Flies */
+.flies {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.fly {
+  position: absolute;
+  height: auto;
+  transform: rotate(var(--turn, 0deg)) scaleX(var(--flip, 1));
+  pointer-events: none;
+  user-select: none;
+}
+
+/* The small fly in the header: only on narrow screens,
+   where there is no margin to put them in. */
+.fly-small {
+  display: none;
+}
+
+@media (max-width: 60rem) {
+  .flies {
+    display: none;
+  }
+
+  .fly-small {
+    display: block;
+  }
+
+  header h1 {
+    padding-right: 4.5rem;
+  }
+
+  header .fly-small {
+    top: 0.2rem;
+    right: 0;
+  }
+}
+
+@media (max-width: 30rem) {
+  html {
+    font-size: 1.0625rem;
+  }
+
+  main {
+    padding-top: 3.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
