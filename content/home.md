@@ -39,9 +39,9 @@ I've worked in quantum computing, software engineering, cybersecurity, and recen
 - [Should we keep feeding the AI machine?](https://itsthenew.substack.com/p/should-we-keep-feeding-the-ai-machine)
   An opinionated essay about data governance. *The New (Substack), 2026.*
 - [PROD](https://prodgang.github.io/prod/words/intro.html)
-  A short online book about productive numbers: an alternative number system which cannot count and writes numbers as trees. Pratical applications remain an open question. *2025.*
+  A short online book about productive numbers: an alternative number system which cannot count and writes numbers as trees. Practical applications remain an open question. *2025.*
 - [Can a Computer Really Write Poetry?](https://hdsr.mitpress.mit.edu/pub/lpq8o3bl/release/1)
-  An article about whether LLMs can write poetry. Written a few months before the release of GPT-4, wrote good enough poetry to make this article rather obselete. *Harvard Data Science Review, 2022.* 
+  An article about whether LLMs can write poetry. Written a few months before the release of GPT-4, wrote good enough poetry to make this article rather obsolete. *Harvard Data Science Review, 2022.* 
 - [Quantum teleportation from scratch to magic](https://edwinagnew1.medium.com/quantum-teleportation-from-scratch-to-magic-part-1-the-what-e51b543ff036)
   A four-part series explaining quantum teleportation from the perspective of a wide-eyed student stuck in lockdown. Some of the explanations get a little carried away. *Medium, 2020–2021.* 
 

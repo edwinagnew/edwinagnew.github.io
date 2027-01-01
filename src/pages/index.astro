@@ -4,13 +4,12 @@ import { Content, frontmatter } from "../../content/home.md";
 import "../styles/site.css";
 
 // Flies in the page margins (wide screens only). Edit freely:
-// side = which margin, top = distance from the top of the page,
+// side = which margin, top = distance from the top of the page (e.g. "600px" or "50%"),
 // x = where in the margin (0 = page edge, 1 = against the text),
 // size = width in pixels, turn = angle in degrees.
 // The drawings face left; flies in the left margin are flipped to face the text.
 const marginFlies = [
-  { src: "/flies/fly-1.svg", side: "left", top: 140, x: 0.55, size: 112, turn: 12 },
-  { src: "/flies/fly-4.svg", side: "right", top: 560, x: 0.4, size: 104, turn: 20 },
+  { src: "/flies/fly-4.svg", side: "right", top: "50%", x: 0.45, size: 104, turn: 20 },
 ];
 ---
 
@@ -31,7 +30,7 @@ const marginFlies = [
           src={f.src}
           alt=""
           width={f.size}
-          style={`top:${f.top}px;${f.side}:calc((50% - var(--column) / 2 - ${f.size}px) * ${f.x});--turn:${f.turn}deg;--flip:${f.side === "left" ? -1 : 1}`}
+          style={`top:${f.top};${f.side}:calc((50% - var(--column) / 2 - ${f.size}px) * ${f.x});--turn:${f.turn}deg;--flip:${f.side === "left" ? -1 : 1}`}
         />
       ))}
     </div>
